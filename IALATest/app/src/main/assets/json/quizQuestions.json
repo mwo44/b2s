@@ -1,1 +1,73 @@
-
+{
+  "language":{
+    "logo":"logo.png",
+    "welcome":"IALA Test",
+    "introduction":"IALA Test. Wprowadzenie.",
+    "start":"Przyciśnij Start",
+    "score":"Twój wynik",
+    "reset":"Jeszcze raz",
+    "next":"Następne pytanie",
+    "answer":{
+      "correct":"Prawidłowo!",
+      "wrong":"Niestety, źle."
+    },
+    "submit":"Sprawdź"
+  },
+  "questions":{
+    "01":{
+      "image":"01.jpg",
+      "question":"Co widzisz?",
+      "options":[
+        "Statek o napędzie mechanicznym w drodze o długości mniejszej niż 50m, widok od dziobu",
+        "Statek o napędzie żaglowym na kotwicy o długości większej niż 30m, widok od burty",
+        "Statek o napędzie ciśnieniowym na mieliźnie o długości większej niż 12m, zajęty trałowaniem",
+        "Statek o napędzie grawitacyjnym na cumie o długości większej niż 300m, widok od rufy"
+      ],
+      "answer":0
+    },
+    "02":{
+      "image":"02.jpg",
+      "question":"Co widzisz?",
+      "options":[
+        "Statek o napędzie żaglowym na kotwicy o długości większej niż 30m, widok od burty",
+        "Statek o napędzie ciśnieniowym na mieliźnie o długości większej niż 12m, zajęty trałowaniem",
+        "Statek o napędzie grawitacyjnym na cumie o długości większej niż 300m, widok od rufy",
+        "Statek o napędzie mechanicznym w drodze o długości mniejszej niż 50m, widok prawej burty"
+      ],
+      "answer":3
+    },
+    "03":{
+      "image":"03.jpg",
+      "question":"Co widzisz?",
+      "options":[
+        "Statek o napędzie ciśnieniowym na mieliźnie o długości większej niż 12m, zajęty trałowaniem",
+        "Statek o napędzie grawitacyjnym na cumie o długości większej niż 300m, widok od rufy",
+        "Statek o napędzie mechanicznym w drodze o długości 50m i większej, widok od dziobu",
+        "Statek o napędzie żaglowym na kotwicy o długości większej niż 30m, widok od burty"
+      ],
+      "answer":2
+    },
+    "04":{
+      "image":"04.jpg",
+      "question":"Co widzisz?",
+      "options":[
+        "Statek o napędzie grawitacyjnym na cumie o długości większej niż 300m, widok od rufy",
+        "Statek pchający o napędzie mechanicznym i statek pchany w przód o długości mniejszej niż 50m, nietworzące jednostki zespolonej, w drodze, widok od dziobu",
+        "Statek o napędzie ciśnieniowym na mieliźnie o długości większej niż 12m, zajęty trałowaniem",
+        "Statek o napędzie żaglowym na kotwicy o długości większej niż 30m, widok od burty"
+      ],
+      "answer": 1
+    },
+    "05":{
+      "image":"05.gif",
+      "question":"Co widzisz?",
+      "options":[
+        "Oznakowanie kardynalne - znak północny",
+        "Oznakowanie kardynalne - znak wschodni",
+        "Oznakowanie kardynalne - znak południowy",
+        "Oznakowanie międzynarodowego pozdrowienia przepływających statków"
+      ],
+      "answer":[0,1,2]
+    }
+  }
+}
